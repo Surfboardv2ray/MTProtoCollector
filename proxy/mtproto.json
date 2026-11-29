@@ -4,35 +4,35 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "91.234.147.30",
-            "port": "443",
-            "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "server": "sefid.goooalir.co.uk",
+            "port": "8443",
+            "secret": "dd104462821249bd7ac519130220c25d09",
+            "name": "@ProxysHUB|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=91.234.147.30&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=sefid.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09&@ProxysHUB|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "91.234.147.33",
+            "server": "83.98.176.77",
             "port": "443",
-            "secret": "AAAAAAAAAAAAAAAAAAAAAA==\/",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "secret": "ee595667025d37825260b2646b857da2ea38332e39382e3137362e3737",
+            "name": "@ProxysHUB|\ud83c\uddf3\ud83c\uddf1"
         },
-        "link": "https:\/\/t.me\/proxy?server=91.234.147.33&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==\/&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=83.98.176.77&port=443&secret=ee595667025d37825260b2646b857da2ea38332e39382e3137362e3737&@ProxysHUB|\ud83c\uddf3\ud83c\uddf1"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "91.234.147.33",
-            "port": "2020",
-            "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "server": "px1.safeseller.ir",
+            "port": "8443",
+            "secret": "dd327f53f5a63e0b2cdf543183101f6d9e",
+            "name": "@ProxysHUB|\ud83c\uddfa\ud83c\udde6"
         },
-        "link": "https:\/\/t.me\/proxy?server=91.234.147.33&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=px1.safeseller.ir&port=8443&secret=dd327f53f5a63e0b2cdf543183101f6d9e&@ProxysHUB|\ud83c\uddfa\ud83c\udde6"
     }
 ]
