@@ -4,23 +4,23 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "85.133.199.21",
-            "port": "8443",
-            "secret": "104462821249bd7ac519130220c25d09",
+            "server": "212.108.98.8",
+            "port": "443",
+            "secret": "FgMBAgABAAH8AwOG4kw63Q",
             "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=85.133.199.21&port=8443&secret=104462821249bd7ac519130220c25d09&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=212.108.98.8&port=443&secret=FgMBAgABAAH8AwOG4kw63Q&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "212.108.98.8",
-            "port": "443",
-            "secret": "3RYDAQIAAQAB_AMDhuJMOt0",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "server": "px1.safeseller.ir",
+            "port": "8443",
+            "secret": "dd355de3c619d72cdad6fd19174b3b89d3",
+            "name": "@ProxysHUB|\ud83c\uddfa\ud83c\udde6"
         },
-        "link": "https:\/\/t.me\/proxy?server=212.108.98.8&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=px1.safeseller.ir&port=8443&secret=dd355de3c619d72cdad6fd19174b3b89d3&@ProxysHUB|\ud83c\uddfa\ud83c\udde6"
     }
 ]
