@@ -4,23 +4,23 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "212.108.98.8",
+            "server": "visu60.sorrelbay.xyz",
             "port": "443",
-            "secret": "FgMBAgABAAH8AwOG4kw63Q",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "secret": "ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275",
+            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf1"
         },
-        "link": "https:\/\/t.me\/proxy?server=212.108.98.8&port=443&secret=FgMBAgABAAH8AwOG4kw63Q&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=visu60.sorrelbay.xyz&port=443&secret=ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275&@ProxysHUB|\ud83c\uddee\ud83c\uddf1"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "px1.safeseller.ir",
-            "port": "8443",
-            "secret": "dd355de3c619d72cdad6fd19174b3b89d3",
-            "name": "@ProxysHUB|\ud83c\uddfa\ud83c\udde6"
+            "server": "winter.lavazem2.co.uk",
+            "port": "2053",
+            "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=px1.safeseller.ir&port=8443&secret=dd355de3c619d72cdad6fd19174b3b89d3&@ProxysHUB|\ud83c\uddfa\ud83c\udde6"
+        "link": "https:\/\/t.me\/proxy?server=winter.lavazem2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     }
 ]
