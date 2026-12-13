@@ -4,23 +4,35 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "62.60.184.14",
-            "port": "8880",
-            "secret": "104462821249bd7ac519130220c25d09",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "server": "edge.turboass.live",
+            "port": "443",
+            "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+            "name": "@ProxysHUB|\ud83c\udde7\ud83c\udde9"
         },
-        "link": "https:\/\/t.me\/proxy?server=62.60.184.14&port=8880&secret=104462821249bd7ac519130220c25d09&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665&@ProxysHUB|\ud83c\udde7\ud83c\udde9"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "62.60.190.7",
-            "port": "2020",
-            "secret": "00000000000000000000000000000000",
+            "server": "178.105.83.137",
+            "port": "8443",
+            "secret": "1603010200010001fc030386e24c3add",
+            "name": "@ProxysHUB|\ud83c\udde9\ud83c\uddea"
+        },
+        "link": "https:\/\/t.me\/proxy?server=178.105.83.137&port=8443&secret=1603010200010001fc030386e24c3add&@ProxysHUB|\ud83c\udde9\ud83c\uddea"
+    },
+    {
+        "scheme": "https",
+        "host": "t.me",
+        "path": "\/proxy",
+        "query": {
+            "server": "212.108.98.7",
+            "port": "443",
+            "secret": "1603010200010001fc030386e24c3add",
             "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=62.60.190.7&port=2020&secret=00000000000000000000000000000000&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=212.108.98.7&port=443&secret=1603010200010001fc030386e24c3add&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     }
 ]
