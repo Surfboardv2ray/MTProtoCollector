@@ -4,35 +4,35 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "www.esantion.info",
-            "port": "2020",
-            "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
+            "server": "62.60.184.137",
+            "port": "2096",
+            "secret": "79e344818749bd7ac519130220c25d09",
             "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=www.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=62.60.184.137&port=2096&secret=79e344818749bd7ac519130220c25d09&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "web.esantion.info",
+            "server": "666.loplopp.online",
             "port": "443",
-            "secret": "AAAAAAAAAAAAAAAAAAAAAA==|",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "secret": "7g5DkNNuiXigayKGC84L0G82NjYubG9wbG9wcC5vbmxpbmU",
+            "name": "@ProxysHUB|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=web.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==|&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=666.loplopp.online&port=443&secret=7g5DkNNuiXigayKGC84L0G82NjYubG9wbG9wcC5vbmxpbmU&@ProxysHUB|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "www.esantion.info",
+            "server": "p1.arvnovin.cv",
             "port": "443",
-            "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
-            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+            "secret": "eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d",
+            "name": "@ProxysHUB|\ud83c\udded\ud83c\uddf0"
         },
-        "link": "https:\/\/t.me\/proxy?server=www.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=p1.arvnovin.cv&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d&@ProxysHUB|\ud83c\udded\ud83c\uddf0"
     }
 ]
