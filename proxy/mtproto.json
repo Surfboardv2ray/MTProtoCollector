@@ -4,35 +4,35 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "d.vpscode.ir",
-            "port": "53263",
-            "secret": "Lbcp8Ff3yVSRkp0aKbkTSw",
-            "name": "@ProxysHUB|\ud83c\udded\ud83c\uddf0"
+            "server": "168.119.142.36",
+            "port": "443",
+            "secret": "dd79e7010200010007f0030386e24c3add",
+            "name": "@ProxysHUB|\ud83c\udde9\ud83c\uddea"
         },
-        "link": "https:\/\/t.me\/proxy?server=d.vpscode.ir&port=53263&secret=Lbcp8Ff3yVSRkp0aKbkTSw&@ProxysHUB|\ud83c\udded\ud83c\uddf0"
+        "link": "https:\/\/t.me\/proxy?server=168.119.142.36&port=443&secret=dd79e7010200010007f0030386e24c3add&@ProxysHUB|\ud83c\udde9\ud83c\uddea"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "62.60.184.241",
+            "server": "62.60.184.131",
             "port": "8880",
             "secret": "EERighJJvXrFGRMCIMJdCQ",
             "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=62.60.184.241&port=8880&secret=EERighJJvXrFGRMCIMJdCQ&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=62.60.184.131&port=8880&secret=EERighJJvXrFGRMCIMJdCQ&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     },
     {
         "scheme": "https",
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "151.115.61.136",
-            "port": "38443",
-            "secret": "ddca11911c0de0faffec7edbada55cab1e",
-            "name": "@ProxysHUB|\ud83c\uddf5\ud83c\uddf1"
+            "server": "62.60.190.32",
+            "port": "2020",
+            "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
+            "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=151.115.61.136&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e&@ProxysHUB|\ud83c\uddf5\ud83c\uddf1"
+        "link": "https:\/\/t.me\/proxy?server=62.60.190.32&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     }
 ]
