@@ -4,35 +4,11 @@
         "host": "t.me",
         "path": "\/proxy",
         "query": {
-            "server": "amper.road-digger.info.",
-            "port": "443",
-            "secret": "3YnjRIGHSb16wSEzAiDCXQk=",
-            "name": "@ProxysHUB|\ud83c\udde9\ud83c\uddea"
-        },
-        "link": "https:\/\/t.me\/proxy?server=amper.road-digger.info.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk=&@ProxysHUB|\ud83c\udde9\ud83c\uddea"
-    },
-    {
-        "scheme": "https",
-        "host": "t.me",
-        "path": "\/proxy",
-        "query": {
-            "server": "proxy5.masihpanel.cv",
-            "port": "8443",
-            "secret": "eec1e627d6c0cdf3ac2276d71fb184cb677777772e77696b6970656469612e6f7267",
-            "name": "@ProxysHUB|\ud83c\uddf8\ud83c\uddea"
-        },
-        "link": "https:\/\/t.me\/proxy?server=proxy5.masihpanel.cv&port=8443&secret=eec1e627d6c0cdf3ac2276d71fb184cb677777772e77696b6970656469612e6f7267&@ProxysHUB|\ud83c\uddf8\ud83c\uddea"
-    },
-    {
-        "scheme": "https",
-        "host": "t.me",
-        "path": "\/proxy",
-        "query": {
-            "server": "85.133.200.150",
-            "port": "2096",
-            "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+            "server": "62.60.184.141",
+            "port": "8880",
+            "secret": "EERighJJvXrFGRMCIMJdCQ",
             "name": "@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
         },
-        "link": "https:\/\/t.me\/proxy?server=85.133.200.150&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
+        "link": "https:\/\/t.me\/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ&@ProxysHUB|\ud83c\uddee\ud83c\uddf7"
     }
 ]
